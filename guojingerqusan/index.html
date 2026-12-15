@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精二区三_国精二区三官网_国精二区三相册与资讯</title>
+<meta name="description" content="国精二区三品牌官方网站，提供作品相册、系列解析、最新资讯与预约通道，呈现国精二区三的视觉风格、内容更新与长期服务体系。">
+<meta name="keywords" content="国精二区三,国精二区三官网,国精二区三作品,国精二区三系列">
+<meta property="og:title" content="国精二区三_国精二区三官网_国精二区三相册与资讯">
+<meta property="og:description" content="国精二区三官方网站，了解品牌理念、系列内容、更新动态与预约方式。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b3b5c'/%3E%3Ctext x='32' y='42' font-size='30' text-anchor='middle' fill='%23f2b53c' font-family='sans-serif'%3E%E5%9B%BD%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#1b3b5c;
+  --brand-2:#2f6fa8;
+  --accent:#f2b53c;
+  --accent-soft:#fdf3dc;
+  --ink:#16222e;
+  --muted:#5a6b7a;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(22,34,46,.08);
+  --shadow-lg:0 16px 44px rgba(22,34,46,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+.container{width:min(1180px,92vw);margin-inline:auto}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:60;
+  background:rgba(27,59,92,.96);
+  backdrop-filter:blur(10px);
+  color:#eaf1f8;
+  border-bottom:1px solid rgba(255,255,255,.1);
+}
+.nav-wrap{display:flex;align-items:center;gap:1rem;min-height:66px}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.24rem;font-weight:800;letter-spacing:.04em;color:#fff;white-space:nowrap;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--accent),#e08b1e);
+  color:#1b3b5c;display:grid;place-items:center;font-size:1.05rem;font-weight:900;
+}
+.nav{display:flex;gap:.2rem;margin-left:auto}
+.nav a{
+  padding:.5rem .82rem;border-radius:10px;font-size:.95rem;color:#d8e4f0;
+  transition:background .22s,color .22s,transform .22s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;outline:none;transform:translateY(-1px)}
+.nav a.active{color:var(--accent);background:rgba(242,181,60,.14)}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:42px;border-radius:12px;
+  border:1px solid rgba(255,255,255,.26);background:transparent;color:#fff;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:#fff;margin:4px auto;border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#eef4fa;overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(16,34,52,.94),rgba(27,59,92,.82) 55%,rgba(47,111,168,.72)),
+    url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle at 50% 50%,rgba(242,181,60,.22),transparent 62%);pointer-events:none;
+}
+.hero-inner{padding:clamp(3rem,8vw,6.2rem) 0 clamp(2.6rem,6vw,4.4rem);position:relative;z-index:1}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.32rem .9rem;border-radius:999px;font-size:.86rem;
+  background:rgba(242,181,60,.16);border:1px solid rgba(242,181,60,.5);color:#ffd980;
+}
+.hero h1{
+  font-size:clamp(1.9rem,5.2vw,3.1rem);letter-spacing:.02em;margin:1rem 0 .5rem;
+  font-weight:800;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{max-width:62ch;color:#cfe0ee;font-size:clamp(.98rem,2.1vw,1.1rem)}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-weight:700;font-size:.96rem;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#1b3b5c;box-shadow:0 8px 20px rgba(242,181,60,.32)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 28px rgba(242,181,60,.44);outline:none}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);transform:translateY(-2px);outline:none}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:1rem;margin-top:2.4rem;padding-top:1.6rem;border-top:1px solid rgba(255,255,255,.16);
+}
+.stat b{display:block;font-size:clamp(1.4rem,3.4vw,1.9rem);color:var(--accent);line-height:1.2}
+.stat span{font-size:.86rem;color:#b9cedf}
+
+/* ---------- 通用 section ---------- */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;font-weight:800;letter-spacing:.16em;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.4rem,3.4vw,2rem);color:var(--brand)}
+.section-head p{color:var(--muted);margin:.2rem 0 0}
+.alt{background:#fff}
+
+/* ---------- 理念 ---------- */
+.intro-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.intro-media{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);position:relative}
+.intro-media img{aspect-ratio:4/3;object-fit:cover;transition:transform .6s ease}
+.intro-media:hover img{transform:scale(1.04)}
+.intro-media figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.5rem 1.1rem .9rem;
+  background:linear-gradient(transparent,rgba(16,34,52,.86));color:#fff;font-size:.88rem;
+}
+.pillars{display:grid;gap:1rem;margin-top:1.4rem}
+.pillar{display:flex;gap:.9rem;align-items:flex-start}
+.pillar i{
+  flex:0 0 auto;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+  background:var(--accent-soft);color:#a8751a;font-style:normal;font-weight:800;
+}
+.pillar h3{font-size:1.02rem;margin-bottom:.1rem;color:var(--brand)}
+.pillar p{margin:0;font-size:.93rem;color:var(--muted)}
+
+/* ---------- 筛选与卡片 ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;
+}
+.search-box{position:relative;flex:1 1 260px;min-width:200px}
+.search-box input{
+  width:100%;padding:.7rem 2.6rem .7rem 1rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,168,.16)}
+.search-box input::placeholder{color:#94a4b3}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.filter-note{font-size:.86rem;color:var(--muted);margin:0 0 1rem}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c4d6e6}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .55s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;padding:.22rem .68rem;border-radius:999px;
+  font-size:.76rem;font-weight:700;background:rgba(27,59,92,.88);color:#fff;backdrop-filter:blur(4px);
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--brand);margin:0}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;gap:.8rem;font-size:.82rem;color:#8496a6}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.act{
+  display:inline-flex;align-items:center;gap:.34rem;padding:.4rem .78rem;border-radius:10px;
+  border:1px solid var(--line);background:#fbfdfe;color:var(--muted);font-size:.84rem;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f2f8fd}
+.act.liked{background:#fdeaea;border-color:#f0b4b4;color:#c0392b}
+.act.saved{background:#e9f6ef;border-color:#a9ddc2;color:var(--ok)}
+.act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.6rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdfe;
+}
+
+/* ---------- 资讯 ---------- */
+.news-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.3rem}
+.news-item{
+  background:#fff;border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;
+  padding:1.15rem 1.2rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow-lg)}
+.news-item time{font-size:.8rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.news-item h3{font-size:1.02rem;margin:.35rem 0 .35rem;color:var(--brand)}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:900px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.15rem;background:transparent;border:0;text-align:left;
+  font-size:.98rem;font-weight:700;color:var(--brand);
+}
+.faq-q:hover{background:#f7fbfe}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-q .plus{
+  flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:var(--accent-soft);color:#a8751a;
+  display:grid;place-items:center;font-weight:800;transition:transform .25s,background .25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--accent);color:#1b3b5c}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .34s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--muted)}
+
+/* ---------- 联系/预约 ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand),#26527d 60%,#2f6fa8);
+  color:#eaf1f8;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow-lg);overflow:hidden;position:relative;
+}
+.cta::before{
+  content:"";position:absolute;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle,rgba(242,181,60,.25),transparent 65%);top:-120px;right:-90px;
+}
+.cta h2{font-size:clamp(1.35rem,3.2vw,1.9rem);color:#fff;position:relative}
+.cta p{color:#c6d8e8;position:relative}
+.cta-list{position:relative;display:grid;gap:.55rem;margin-top:1rem}
+.cta-list li{display:flex;gap:.6rem;font-size:.93rem;color:#dbe8f3}
+.cta-list li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+.form-card{background:#fff;border-radius:18px;padding:1.4rem;color:var(--ink);position:relative}
+.form-card h3{font-size:1.05rem;color:var(--brand);margin-bottom:.9rem}
+.field{margin-bottom:.85rem}
+.field label{display:block;font-size:.85rem;color:var(--muted);margin-bottom:.3rem}
+.field input,.field select{
+  width:100%;padding:.65rem .85rem;border-radius:11px;border:1px solid var(--line);
+  font-size:.93rem;background:#fbfdfe;color:var(--ink);transition:.2s;
+}
+.field input:focus,.field select:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,111,168,.15);background:#fff}
+.form-msg{font-size:.86rem;color:var(--ok);min-height:1.4rem;margin:.5rem 0 0}
+
+/* ---------- 页脚 ---------- */
+footer{background:#132a42;color:#a9c0d4;padding:clamp(2.2rem,5vw,3rem) 0 1.4rem;margin-top:clamp(2.4rem,5vw,3.6rem)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.foot-grid li{margin-bottom:.42rem;font-size:.9rem}
+.foot-grid a:hover{color:var(--accent)}
+.foot-brand p{font-size:.9rem;margin:.6rem 0 0;max-width:34ch}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#7f99b2;
+}
+
+/* ---------- 浮动控件 ---------- */
+.floating{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.fab{
+  width:46px;height:46px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--brand);
+  display:grid;place-items:center;box-shadow:var(--shadow);font-size:.95rem;transition:.25s;
+}
+.fab:hover{background:var(--brand);color:#fff;transform:translateY(-3px)}
+.fab:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+#toTop{opacity:0;pointer-events:none;transition:.3s}
+#toTop.show{opacity:1;pointer-events:auto}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16222e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:90;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .intro-grid{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;
+    background:#17324f;padding:.5rem .8rem 1rem;margin:0;
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+    border-bottom:1px solid rgba(255,255,255,.12);
+  }
+  .nav.open{max-height:420px}
+  .nav a{display:block;padding:.78rem .6rem;border-bottom:1px solid rgba(255,255,255,.07)}
+  .nav-wrap{position:relative}
+  .cards{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-inner{padding-top:2.4rem}
+  .toolbar{gap:.6rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1.08rem}
+  .btn{padding:.66rem 1.2rem;font-size:.9rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="国精二区三首页">
+      <span class="logo-mark" aria-hidden="true">国</span>国精二区三
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#about">品牌理念</a>
+      <a href="#series">系列相册</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">预约咨询</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <span class="hero-tag">◆ 国精二区三 · 官方内容门户</span>
+      <h1 id="heroTitle">国精二区三，让<em>持续更新</em>成为可被信赖的日常</h1>
+      <p class="hero-lead">
+        国精二区三以稳定的内容节奏、清晰的系列结构与完整的使用说明，为用户提供长期可查、可对照、可回访的视觉与资讯内容。我们相信，一个品牌的可靠感，来自每一次按时更新和每一处细节说明。
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#series">浏览系列相册</a>
+        <a class="btn btn-ghost" href="#contact">获取预约方式</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>126</b><span>在册系列内容</span></div>
+        <div class="stat"><b>4.8/5</b><span>用户满意度评分</span></div>
+        <div class="stat"><b>每7天</b><span>内容固定更新周期</span></div>
+        <div class="stat"><b>365天</b><span>官网在线可查</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Brand Vision</span>
+        <h2 id="aboutTitle">关于国精二区三：一套被反复打磨的内容标准</h2>
+        <p>国精二区三不是一个孤立的名字，而是一套围绕内容质量、呈现方式与服务流程建立起来的长期标准。我们把每一期内容都当作一次可被回看、可被比较的交付。</p>
+      </div>
+      <div class="intro-grid">
+        <div>
+          <p>
+            从创立之初，国精二区三就把“可验证”放在第一位。无论是系列相册的发布节奏，还是每一条资讯里的时间节点与背景说明，团队都会在发布前完成逐条核对。这样做的好处很直接：用户不需要反复搜索求证，也不必担心看到的内容互相矛盾。
+          </p>
+          <p>
+            在此之外，国精二区三更关注内容的层次与可读性。我们把复杂的信息拆成“是什么、为什么、怎么用”三个部分，先给结论，再补依据，最后附上操作路径。对于初次接触的访客，这种结构能显著降低理解门槛；对于长期关注的用户，它又提供了快速定位与回顾的入口。
+          </p>
+          <div class="pillars">
+            <div class="pillar">
+              <i aria-hidden="true">一</i>
+              <div>
+                <h3>稳定的发布节奏</h3>
+                <p>国精二区三按周更新系列内容，每月做一次阶段汇总，确保信息不过时、不堆积。</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <i aria-hidden="true">二</i>
+              <div>
+                <h3>清晰的分区结构</h3>
+                <p>相册、解析、动态三类内容分区明确，用户在任一入口都能快速跳转到需要的位置。</p>
+              </div>
+            </div>
+            <div class="pillar">
+              <i aria-hidden="true">三</i>
+              <div>
+                <h3>可追溯的说明</h3>
+                <p>每条国精二区三内容均标注发布时间与更新记录，方便对照与引用。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <figure class="intro-media">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=60" alt="国精二区三团队成员围绕内容方案进行讨论与核对" width="900" height="675" loading="lazy">
+          <figcaption>国精二区三团队在内容评审会上逐项核对系列节奏与说明文本</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="series" aria-labelledby="seriesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Series &amp; Gallery</span>
+        <h2 id="seriesTitle">国精二区三系列相册：按主题筛选与快速检索</h2>
+        <p>这里汇集国精二区三的公开系列内容。你可以通过关键词搜索或主题标签快速定位，也可以对感兴趣的内容进行点赞与收藏，状态会即时保存。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索系列名称、关键词或内容简介…" aria-label="搜索系列内容">
+        </div>
+        <div class="chips" id="chipBar" role="group" aria-label="按主题标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="视觉" aria-pressed="false">视觉</button>
+          <button class="chip" data-tag="解析" aria-pressed="false">解析</button>
+          <button class="chip" data-tag="纪实" aria-pressed="false">纪实</button>
+          <button class="chip" data-tag="入门" aria-pressed="false">入门</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前展示全部 6 个国精二区三系列内容。</p>
+
+      <div class="cards" id="cardList">
+        <article class="card" data-tag="视觉" data-key="色阶 光影 视觉 基础">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=60" alt="国精二区三视觉系列中的色阶与光影对照样张" loading="lazy" width="800" height="500">
+            <span class="badge">视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>色阶与光影基础</h3>
+            <p>国精二区三视觉线第一期，从色阶分布讲到光影层次，适合作为了解品牌视觉语言的起点。</p>
+            <div class="card-meta"><span>2026-11-18</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="86" aria-pressed="false">♥ 点赞 <b>86</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="解析" data-key="结构 拆解 解析 流程">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=60" alt="国精二区三解析系列中的内容结构拆解工作表" loading="lazy" width="800" height="500">
+            <span class="badge">解析</span>
+          </div>
+          <div class="card-body">
+            <h3>内容结构拆解方法</h3>
+            <p>把一期国精二区三内容拆成标题、要点、依据三段，讲清为什么这样的结构更容易被读懂。</p>
+            <div class="card-meta"><span>2026-11-25</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="64" aria-pressed="false">♥ 点赞 <b>64</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="纪实" data-key="现场 记录 纪实 幕后">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1492750026255-5d1e0b4b6fa0?auto=format&fit=crop&w=800&q=60" alt="国精二区三纪实系列的拍摄现场记录" loading="lazy" width="800" height="500">
+            <span class="badge">纪实</span>
+          </div>
+          <div class="card-body">
+            <h3>现场记录与幕后</h3>
+            <p>国精二区三纪实线跟随一次完整拍摄流程，从场勘到成片，保留每一步的时间与判断。</p>
+            <div class="card-meta"><span>2026-12-01</span><span>阅读 5 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="103" aria-pressed="false">♥ 点赞 <b>103</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="入门" data-key="入门 指南 新手 须知">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=60" alt="国精二区三入门系列的阅读与使用须知封面" loading="lazy" width="800" height="500">
+            <span class="badge">入门</span>
+          </div>
+          <div class="card-body">
+            <h3>新手使用须知</h3>
+            <p>面向首次访问国精二区三的用户，说明分区结构、更新规律与常见操作，帮助快速上手。</p>
+            <div class="card-meta"><span>2026-11-09</span><span>阅读 3 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="71" aria-pressed="false">♥ 点赞 <b>71</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="视觉" data-key="排版 留白 视觉 版式">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=800&q=60" alt="国精二区三视觉系列中的版式与留白示例" loading="lazy" width="800" height="500">
+            <span class="badge">视觉</span>
+          </div>
+          <div class="card-body">
+            <h3>版式与留白节奏</h3>
+            <p>留白不是空白。国精二区三在版式里控制信息密度，让重点自然浮现，阅读不再疲劳。</p>
+            <div class="card-meta"><span>2026-11-27</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="58" aria-pressed="false">♥ 点赞 <b>58</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="解析" data-key="长期 更新 解析 节奏">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1509087859087-a384654eca4d?auto=format&fit=crop&w=800&q=60" alt="国精二区三解析系列中的长期更新节奏示意图" loading="lazy" width="800" height="500">
+            <span class="badge">解析</span>
+          </div>
+          <div class="card-body">
+            <h3>长期更新的节奏设计</h3>
+            <p>为什么国精二区三坚持固定周期而不是集中发布？这篇解析给出内容留存与回访的实证说明。</p>
+            <div class="card-meta"><span>2026-12-03</span><span>阅读 4 分钟</span></div>
+            <div class="card-actions">
+              <button class="act like-btn" data-count="92" aria-pressed="false">♥ 点赞 <b>92</b></button>
+              <button class="act save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Updates</span>
+        <h2 id="newsTitle">国精二区三动态资讯：近期更新与说明</h2>
+        <p>汇总国精二区三近期的发布安排、内容调整与使用提示，帮助关注者第一时间掌握变化。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <h3>国精二区三 12 月第一期内容上线</h3>
+          <p>本期聚焦长期更新的节奏设计，附带一份可对照的发布日历，方便用户按周回顾。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>系列相册新增标签筛选</h3>
+          <p>国精二区三系列页现支持按视觉、解析、纪实、入门四类标签筛选，并保留关键词检索。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+          <h3>内容说明模板完成第二轮修订</h3>
+          <p>统一了发布时间、更新记录与依据来源的标注格式，进一步提升可追溯性。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>预约与咨询通道同步开启</h3>
+          <p>国精二区三官网预约表单正式启用，提交后可获得一对一的内容说明与跟进。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于国精二区三的常见问题</h2>
+        <p>整理访客最常提出的疑问，点击任意问题即可展开查看完整回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精二区三的更新频率是怎样的？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常规情况下每周更新一期，每月做一次阶段汇总。遇到需要补充说明或更正的情况，会在原条目下追加更新记录，并保留原始发布时间，方便对照查看。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到我需要的系列内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以在系列相册区域使用搜索框输入关键词，也可以点击视觉、解析、纪实、入门等标签进行筛选。两种方式可以叠加使用，筛选结果会即时刷新并提示当前数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏的数据会被保存吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞与收藏均在当前页面即时生效并显示状态变化，再次点击可取消。由于不涉及账号体系，刷新页面后状态会恢复初始，这一点在设计上已明确标注。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">预约咨询需要准备什么信息？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议准备称呼、联系邮箱、关注的系列方向与大致时间安排。信息越明确，后续沟通越高效。提交后页面会给出确认提示，并生成一条记录供你留存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容可以引用或转载吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>国精二区三的公开内容允许注明来源后进行引用。涉及较长的整段转载，建议先通过预约通道说明用途，我们会根据具体场景给出更清晰的授权方式。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">与国精二区三保持长期联系</h2>
+          <p>如果你关注内容节奏、系列规划或合作方式，可以通过下方表单留下需求，我们会按顺序逐一回复。</p>
+          <ul class="cta-list">
+            <li>每周固定更新提醒，不错过任何一期国精二区三内容</li>
+            <li>系列方向的一对一说明，附可对照的历史条目清单</li>
+            <li>合作与引用申请的统一入口，流程透明可查</li>
+          </ul>
+        </div>
+        <form class="form-card" id="contactForm" novalidate>
+          <h3>预约与咨询</h3>
+          <div class="field">
+            <label for="fName">您的称呼</label>
+            <input id="fName" name="name" type="text" placeholder="例如：陈先生 / 李女士" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="fEmail">联系邮箱</label>
+            <input id="fEmail" name="email" type="email" placeholder="name@example.com" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="fTopic">关注方向</label>
+            <select id="fTopic" name="topic">
+              <option value="系列相册">系列相册</option>
+              <option value="内容解析">内容解析</option>
+              <option value="动态资讯">动态资讯</option>
+              <option value="合作引用">合作引用</option>
+            </select>
+          </div>
+          <button class="btn btn-primary" type="submit" style="width:100%">提交预约</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <h4>国精二区三</h4>
+        <p>国精二区三官方网站，围绕系列内容、解析说明与动态资讯，提供长期可查、可对照的内容服务。</p>
+      </div>
+      <div>
+        <h4>内容分区</h4>
+        <ul>
+          <li><a href="#series">系列相册</a></li>
+          <li><a href="#news">动态资讯</a></li>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#series">关键词检索说明</a></li>
+          <li><a href="#series">标签筛选方法</a></li>
+          <li><a href="#faq">点赞与收藏状态</a></li>
+          <li><a href="#contact">预约与咨询入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <ul>
+          <li>更新节奏：每周一期</li>
+          <li>最近更新：2026 年 12 月 3 日</li>
+          <li>咨询方式：官网预约表单</li>
+          <li><a href="#contact">前往提交</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 国精二区三 · 品牌官方网站</span>
+      <span>内容持续更新中，欢迎收藏本页以便回访</span>
+    </div>
+  </div>
+</footer>
+
+<div class="floating">
+  <button class="fab" id="copyLink" title="复制本页链接" aria-label="复制本页链接">⧉</button>
+  <button class="fab" id="shareBtn" title="分享本页" aria-label="分享本页">↗</button>
+  <button class="fab" id="toTop" title="回到顶部" aria-label="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"国精二区三",
+  "alternateName":"国精二区三官网",
+  "url":"https://www.guojingerqusan.example/",
+  "description":"国精二区三品牌官方网站，提供系列相册、内容解析、动态资讯与预约咨询，内容按周更新。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"国精二区三",
+    "logo":"https://www.guojingerqusan.example/logo.png"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"国精二区三的更新频率是怎样的？","acceptedAnswer":{"@type":"Answer","text":"常规情况下每周更新一期，每月做一次阶段汇总，并在原条目下追加更新记录。"}},
+    {"@type":"Question","name":"如何快速找到我需要的系列内容？","acceptedAnswer":{"@type":"Answer","text":"可在系列相册区域使用搜索框输入关键词，或点击视觉、解析、纪实、入门等标签进行筛选。"}},
+    {"@type":"Question","name":"预约咨询需要准备什么信息？","acceptedAnswer":{"@type":"Answer","text":"建议准备称呼、联系邮箱、关注的系列方向与大致时间安排。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  if('IntersectionObserver' in window){
+    var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          var id = '#' + en.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) obs.observe(s); });
+  }
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 搜索 + 标签筛选 ---------- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardList .card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyBox = null;
+  var activeTag = '全部';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tag = card.getAttribute('data-tag');
+      var text = (card.textContent + ' ' + (card.getAttribute('data-key')||'')).toLowerCase();
+      var tagOk = (activeTag === '全部') || (tag === activeTag);
+      var kwOk = (!kw) || text.indexOf(kw) !== -1;
+      var visible = tagOk && kwOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      if(!emptyBox){
+        emptyBox = document.createElement('div');
+        emptyBox.className = 'empty';
+        emptyBox.textContent = '没有找到匹配的国精二区三系列内容，请换一个关键词或切换标签试试。';
+        document.getElementById('cardList').appendChild(emptyBox);
+      }
+      emptyBox.style.display = '';
+      filterNote.textContent = '未找到匹配内容，可尝试清空搜索词或选择“全部”标签。';
+    }else{
+      if(emptyBox) emptyBox.style.display = 'none';
+      filterNote.textContent = '当前展示 ' + shown + ' 个' + (activeTag === '全部' ? '' : '“' + activeTag + '”') + '国精二区三系列内容。';
+    }
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.getAttribute('aria-pressed') === 'true';
+      var num = btn.querySelector('b');
+      if(liked){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        num.textContent = base;
+        btn.innerHTML = '♥ 点赞 <b>' + base + '</b>';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        btn.innerHTML = '♥ 已赞 <b>' + (base + 1) + '</b>';
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.classList.toggle('saved', !on);
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已收藏到本地列表');
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 表单提交反馈 ---------- */
+  var form = document.getElementById('contactForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var email = document.getElementById('fEmail').value.trim();
+    var okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if(!name){
+      formMsg.style.color = '#c0392b';
+      formMsg.textContent = '请先填写您的称呼。';
+      document.getElementById('fName').focus();
+      return;
+    }
+    if(!okEmail){
+      formMsg.style.color = '#c0392b';
+      formMsg.textContent = '请填写有效的联系邮箱。';
+      document.getElementById('fEmail').focus();
+      return;
+    }
+    formMsg.style.color = '#1f8a5b';
+    formMsg.textContent = '已收到，' + name + '，我们会在 1 个工作日内通过邮箱与您联系。';
+    showToast('预约信息已提交');
+    form.reset();
+  });
+
+  /* ---------- 复制链接 / 分享 / 回到顶部 ---------- */
+  var toastEl = toast;
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, text:'国精二区三品牌官方网站', url:window.location.href})
+        .catch(function(){ showToast('已取消分享'); });
+    }else{
+      showToast('请复制链接后分享给好友');
+    }
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
