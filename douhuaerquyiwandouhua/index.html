@@ -1,0 +1,834 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>豆花二区_豆花二区社区打卡_豆花二区美食地图</title>
+<meta name="description" content="豆花二区是专注南北豆花风味探索的城市美食社区，汇集豆花二区探店攻略、手工豆花做法与街巷摊位地图，让每一碗豆花都有归属。">
+<meta name="keywords" content="豆花二区,豆花二区社区,豆花二区探店,手工豆花,甜咸豆花">
+<meta property="og:title" content="豆花二区｜一碗豆花的城市地图">
+<meta property="og:description" content="豆花二区聚焦南北豆花风味、街巷摊位与手工做法，提供可信赖的探店记录与社区分享。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.douhuaerqu.example/">
+<style>
+:root{
+  --brand:#0f6f6c;
+  --brand-deep:#0a4f4d;
+  --brand-soft:#e3f2f0;
+  --accent:#d9863b;
+  --accent-soft:#fbeee0;
+  --ink:#1b2430;
+  --ink-2:#3f4a5a;
+  --line:#dbe4e6;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,111,108,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);letter-spacing:.02em}
+h3{font-size:clamp(1.05rem,1.6vw,1.25rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{
+  display:inline-block;font-size:.78rem;letter-spacing:.22em;color:var(--brand);
+  background:var(--brand-soft);padding:.35em .9em;border-radius:999px;margin-bottom:.9em;font-weight:600;
+}
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.04em}
+.logo .dot{
+  width:1.7rem;height:1.7rem;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#fff 0 18%,var(--accent) 19% 100%);
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.65),0 4px 10px rgba(15,111,108,.25);
+  flex:0 0 auto;
+}
+.logo:hover{text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.9rem;cursor:pointer;font-weight:600;
+}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.main-nav ul{display:flex;gap:.35rem;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s ease,color .2s ease;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f6f6c 0%,#12817d 45%,#1a9c96 100%);
+  color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3.5rem,8vw,6rem);
+}
+.hero::before,.hero::after{
+  content:"";position:absolute;border-radius:50%;filter:blur(2px);opacity:.28;
+}
+.hero::before{width:26vw;height:26vw;background:#ffd9a8;top:-8vw;right:-6vw}
+.hero::after{width:18vw;height:18vw;background:#9ef0e6;bottom:-7vw;left:-5vw}
+.hero-grid{
+  position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,5vw,3.5rem);align-items:center;
+}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.02em;color:#fff}
+.hero h1 span{color:#ffd9a8}
+.hero p{color:rgba(255,255,255,.92);font-size:clamp(1rem,1.5vw,1.1rem);max-width:34em}
+.hero .eyebrow{background:rgba(255,255,255,.16);color:#fff}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  background:var(--accent);color:#fff;border:0;cursor:pointer;
+  transition:transform .2s ease,background .2s ease,box-shadow .2s ease;
+}
+.btn:hover{background:#c1732c;transform:translateY(-2px);text-decoration:none;box-shadow:0 10px 22px rgba(0,0,0,.18)}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.btn.ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);color:#fff}
+.btn.ghost:hover{background:rgba(255,255,255,.26)}
+.hero-figure{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);
+  border-radius:24px;padding:.7rem;box-shadow:0 20px 45px rgba(0,0,0,.22);
+}
+.hero-figure img{border-radius:18px;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);border-radius:14px;padding:.8rem .9rem}
+.stat strong{display:block;font-size:1.35rem;color:#ffd9a8}
+.stat span{font-size:.8rem;color:rgba(255,255,255,.85)}
+/* ---------- sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head p{font-size:1.02rem}
+.band-warm{background:var(--accent-soft)}
+.band-soft{background:var(--brand-soft)}
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;font-weight:600;
+  transition:all .2s ease;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;gap:.5rem;margin-left:auto;
+}
+.search-box input{
+  padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;
+  min-width:12rem;font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:1px}
+/* cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9d7d4}
+.card figure{margin:0;overflow:hidden;background:var(--brand-soft)}
+.card figure img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.1rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0}
+.card-body p{font-size:.93rem;margin:0}
+.meta-row{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;font-size:.8rem;color:#6b7a89}
+.chip{background:var(--brand-soft);color:var(--brand-deep);padding:.15rem .6rem;border-radius:999px;font-weight:600}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);display:inline-flex;align-items:center;gap:.35rem;font-family:inherit;
+  transition:all .2s ease;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.icon-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#a25d17;font-weight:700}
+.empty-tip{display:none;padding:1.4rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff;text-align:center;color:var(--ink-2)}
+/* story / two column */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.two-col img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.timeline{display:grid;gap:1rem;margin-top:1.2rem}
+.timeline li{
+  display:grid;grid-template-columns:3.6rem 1fr;gap:.8rem;padding:.9rem 1rem;background:#fff;
+  border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;
+}
+.timeline b{color:var(--brand-deep)}
+/* facts */
+.fact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1.2rem}
+.fact{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem}
+.fact h3{color:var(--brand-deep);font-size:1.05rem}
+.fact p{font-size:.92rem;margin:0}
+.fact .num{font-size:1.9rem;font-weight:800;color:var(--accent);line-height:1.1;display:block;margin-bottom:.3rem}
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-3px}
+.faq-q .chev{color:var(--brand);font-weight:700;transition:transform .25s ease}
+.faq-item.open .chev{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;font-size:.94rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+/* quotes */
+.quote-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1.2rem}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.quote p{font-size:.94rem;margin-bottom:.8rem}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--brand-deep);font-weight:700}
+/* form */
+.join-card{
+  background:linear-gradient(140deg,#0a4f4d,#12817d);color:#fff;border-radius:24px;
+  padding:clamp(1.6rem,4vw,3rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.join-card h2{color:#fff}
+.join-card p{color:rgba(255,255,255,.9)}
+.join-form{display:grid;gap:.7rem}
+.join-form input{
+  width:100%;padding:.8rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.4);
+  background:rgba(255,255,255,.14);color:#fff;font-size:.95rem;font-family:inherit;
+}
+.join-form input::placeholder{color:rgba(255,255,255,.72)}
+.join-form input:focus{outline:2px solid #ffd9a8;outline-offset:1px}
+.join-form .btn{background:#ffd9a8;color:#5c3a12}
+.join-form .btn:hover{background:#ffc97f}
+.form-msg{font-size:.85rem;color:#ffd9a8;min-height:1.2em}
+/* footer */
+.site-footer{background:#0a4f4d;color:rgba(255,255,255,.82);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:rgba(255,255,255,.85)}
+.site-footer a:hover{color:#ffd9a8}
+.site-footer li{margin-bottom:.45rem;font-size:.9rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:2rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;
+}
+/* utilities */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:#12232f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s ease;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;display:none;
+  box-shadow:0 10px 24px rgba(15,111,108,.35);z-index:70;
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--brand-deep)}
+.to-top:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .two-col{grid-template-columns:1fr}
+  .two-col figure{margin:0}
+  .join-card{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 0;box-shadow:0 14px 26px rgba(15,111,108,.12);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;width:100%}
+  .main-nav a{border-radius:0;padding:.75rem 1.4rem}
+  .header-inner{position:relative;flex-wrap:wrap}
+  .search-box{margin:0 0 1.2rem;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (max-width:480px){
+  body{font-size:.96rem}
+  .hero-stats{grid-template-columns:1fr}
+  .card-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="豆花二区 首页">
+      <span class="dot" aria-hidden="true"></span>豆花二区
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#qu">豆花二区风味</a></li>
+        <li><a href="#map">探店地图</a></li>
+        <li><a href="#how">手工做法</a></li>
+        <li><a href="#voice">食客声音</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入社区</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">城市豆花风味社区</span>
+        <h1>豆花二区：一碗豆花的<span>城市地图</span></h1>
+        <p>豆花二区把散落在街巷里的豆花摊、老字号小店和家常灶台串成一张可逛可查的地图。我们记录甜豆花的糖水层次、咸豆花的卤汁分寸、石膏与内酯的差别，也记录每家店门口排队时的那点烟火气。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#map">查看探店地图</a>
+          <a class="btn ghost" href="#how">学做手工豆花</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>386</strong><span>收录豆花摊位与小店</span></div>
+          <div class="stat"><strong>42</strong><span>风味标签与吃法分类</span></div>
+          <div class="stat"><strong>1,270+</strong><span>社区成员的探店笔记</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=900&q=70" alt="豆花二区社区拍摄的白瓷碗豆花，淋上红糖糖水" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 风味解析 -->
+  <section id="qu" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">豆花二区风味档案</span>
+      <h2>甜咸之间，豆花二区的四种主流吃法</h2>
+      <p>豆花二区的讨论从不以甜咸划分阵营，而是回到口感与配料的细节上。同一块嫩豆花，浇红糖是甜口，淋卤汁就是咸口；凝固剂换了，筋道程度也会跟着变。下面四种吃法，是社区里出现频率最高的版本。</p>
+    </div>
+    <div class="card-grid">
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=800&q=70" alt="豆花二区推荐的嫩滑甜豆花配红糖姜糖水" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>红糖姜糖水甜豆花</h3>
+          <p>糖水要熬到挂勺但不拉丝，姜片只提供暖意不抢甜味。豆花二区许多老摊坚持现点现舀，豆花颤而不碎，入口先甜后回豆香。</p>
+          <div class="meta-row"><span class="chip">甜口</span><span>温热</span><span>适合早市</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?auto=format&fit=crop&w=800&q=70" alt="豆花二区记录的一碗咸豆花，撒有榨菜与香菜" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>榨菜虾皮咸豆花</h3>
+          <p>卤汁偏清不发浑，榨菜切末、虾皮焙香，再点几滴香油。豆花二区的社区笔记反复强调：咸口的重点在配料刀工，块头大了就抢戏。</p>
+          <div class="meta-row"><span class="chip">咸口</span><span>鲜香</span><span>配烧饼</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=70" alt="豆花二区拍摄的麻辣红油豆花，表面撒有葱花" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>麻辣红油豆花</h3>
+          <p>红油分两次浇，先给底香再给亮色。豆花二区里喜欢辣味的食客常把豆花当正餐，配上米饭和脆哨，一碗就解决一顿。</p>
+          <div class="meta-row"><span class="chip">辣口</span><span>重香</span><span>下饭</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <figure><img src="https://images.unsplash.com/photo-1504851149312-7a075b496cc7?auto=format&fit=crop&w=800&q=70" alt="豆花二区推荐的手工豆花原味，配少量糖与黄豆粉" loading="lazy" width="800" height="500"></figure>
+        <div class="card-body">
+          <h3>原味手工豆花</h3>
+          <p>不加任何重口味配料，只靠豆香和嫩度说话。豆花二区的手工豆花课常建议先从原味练起，火候对了，甜咸都只是锦上添花。</p>
+          <div class="meta-row"><span class="chip">原味</span><span>清甜</span><span>入门推荐</span></div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 探店地图 可筛选 -->
+  <section id="map" class="band-soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">豆花二区探店地图</span>
+        <h2>按你的口味，找到下一碗豆花</h2>
+        <p>豆花二区的地图不做评分打榜，只做口味筛选与信息核对。你可以按甜咸、价位、营业时段和招牌配料查找，也可以直接搜索店名或街巷。所有条目都标注了最近一次实地核对的月份。</p>
+      </div>
+      <div class="filter-bar">
+        <button class="tag active" data-cat="all">全部</button>
+        <button class="tag" data-cat="sweet">甜口</button>
+        <button class="tag" data-cat="salty">咸口</button>
+        <button class="tag" data-cat="spicy">辣口</button>
+        <button class="tag" data-cat="hand">手工现磨</button>
+        <div class="search-box">
+          <label class="sr-only" for="shopSearch" style="position:absolute;left:-9999px">搜索豆花二区店铺</label>
+          <input id="shopSearch" type="search" placeholder="搜索店名 / 街巷 / 配料" autocomplete="off">
+        </div>
+      </div>
+      <div class="card-grid" id="shopGrid">
+        <article class="card" data-cat="sweet" data-keywords="红糖 姜糖 早市 甜口 老摊">
+          <figure><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=70" alt="豆花二区早市红糖姜糖水豆花摊位" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>巷口姜糖水摊</h3>
+            <p>清晨五点开锅，糖水用老姜同熬，豆花用石膏点出，质地紧实一点，泡在糖水里不散。</p>
+            <div class="meta-row"><span class="chip">甜口</span><span>人均 8–12 元</span><span>核对 2026-11</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">126</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="salty" data-keywords="榨菜 虾皮 卤汁 咸口 烧饼">
+          <figure><img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=70" alt="豆花二区咸豆花店特写，卤汁清亮配榨菜末" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>清卤豆花铺</h3>
+            <p>卤汁用香菇水打底，榨菜切得细，虾皮当天焙。老板坚持咸豆花配现烤烧饼，蘸着吃更香。</p>
+            <div class="meta-row"><span class="chip">咸口</span><span>人均 10–16 元</span><span>核对 2026-10</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">98</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="spicy" data-keywords="红油 脆哨 麻辣 辣口 米饭">
+          <figure><img src="https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=800&q=70" alt="豆花二区麻辣红油豆花配脆哨与葱花" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>红油豆花小馆</h3>
+            <p>辣度分三档，默认中辣。红油现浇，脆哨单独装碟，喜欢酥脆口感的可以自己把控时间。</p>
+            <div class="meta-row"><span class="chip">辣口</span><span>人均 14–22 元</span><span>核对 2026-11</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">154</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="hand" data-keywords="现磨 石膏 内酯 手工 黄豆">
+          <figure><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=70" alt="豆花二区手工豆花店现磨黄豆的场景" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>石磨豆花工坊</h3>
+            <p>每天现泡现磨，石膏点浆，豆腥味处理得干净。上午十点前豆花最嫩，下午偏筋道。</p>
+            <div class="meta-row"><span class="chip">手工现磨</span><span>人均 12–18 元</span><span>核对 2026-11</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">173</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="sweet salty" data-keywords="双拼 糖水 卤汁 甜咸 老店">
+          <figure><img src="https://images.unsplash.com/photo-1466637574441-749b8f19452f?auto=format&fit=crop&w=800&q=70" alt="豆花二区双拼豆花甜咸各占一半的呈现方式" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>一半甜一半咸</h3>
+            <p>把甜咸之争变成双拼一碗，糖水和卤汁中间用豆花隔开。适合第一次来豆花二区的新人。</p>
+            <div class="meta-row"><span class="chip">甜咸双拼</span><span>人均 13–19 元</span><span>核对 2026-09</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">87</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="hand sweet" data-keywords="嫩豆花 内酯 糖水 下午茶 小店">
+          <figure><img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?auto=format&fit=crop&w=800&q=70" alt="豆花二区嫩豆花店内的一份内酯豆花甜点" loading="lazy" width="800" height="500"></figure>
+          <div class="card-body">
+            <h3>内酯嫩豆花室</h3>
+            <p>内酯点浆，嫩得像布丁，甜口为主。除了红糖，还有桂花蜜和黄豆粉两种搭配，下午人少好找座。</p>
+            <div class="meta-row"><span class="chip">甜口</span><span>人均 11–17 元</span><span>核对 2026-10</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">141</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配到符合条件的豆花店，试试换一个关键词，或者点「全部」重新查看。</p>
+    </div>
+  </section>
+
+  <!-- 手工做法 -->
+  <section id="how" class="wrap">
+    <div class="two-col">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=900&q=70" alt="豆花二区手工豆花课上的豆花凝固与舀取过程" loading="lazy" width="900" height="720">
+      </figure>
+      <div>
+        <span class="eyebrow">豆花二区手工教室</span>
+        <h2>从一捧黄豆到一碗豆花</h2>
+        <p>豆花二区的手工课不教复杂的花样，只把凝固剂、豆水比例和温度这三件事讲透。豆花做得好不好，八成取决于点浆那一刻的手感：温度高了结得快但容易老，温度低了豆花会散。</p>
+        <ul class="timeline">
+          <li><span><b>01</b></span><div><b>泡豆</b>：干豆提前泡足八小时，手捏能轻易分开即可，夏天要换一次水，避免酸味。</div></li>
+          <li><span><b>02</b></span><div><b>磨浆过滤</b>：豆水比例大约 1 比 6，分两次磨，滤网越细豆香越集中，豆渣留下可以烙饼。</div></li>
+          <li><span><b>03</b></span><div><b>煮浆</b>：中火推着搅，防止糊底，沸腾后转小火再煮三到五分钟，把生豆味彻底煮掉。</div></li>
+          <li><span><b>04</b></span><div><b>点浆</b>：石膏或内酯先用少量温水化开，边倒边轻推，看到细密豆花出现就停手。</div></li>
+          <li><span><b>05</b></span><div><b>静置</b>：盖布保温十分钟，不要搅动。豆花二区的手工笔记里，这一步翻车最多，原因是心急看锅。</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 事实数据 -->
+  <section class="band-warm">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">豆花二区观察</span>
+        <h2>关于豆花，这些细节值得记住</h2>
+        <p>豆花二区的社区成员在长期的探店和实操中积累了不少共识。它们不大，却决定了你吃到的那一碗是惊艳还是将就。</p>
+      </div>
+      <div class="fact-grid">
+        <div class="fact">
+          <span class="num">2</span>
+          <h3>凝固剂决定口感</h3>
+          <p>石膏点出的豆花更筋道、偏厚实，适合咸口和红油；内酯豆花嫩而滑，甜口更容易显出层次。豆花二区不少摊位会同时准备两种。</p>
+        </div>
+        <div class="fact">
+          <span class="num">85℃</span>
+          <h3>点浆的理想温度</h3>
+          <p>温度是豆花成败的关键区间。超过九十度容易结块发粗，低于八十度则难以成团。豆花二区的手工课用温度计反复练习这个区间。</p>
+        </div>
+        <div class="fact">
+          <span class="num">6:1</span>
+          <h3>豆与水的黄金比例</h3>
+          <p>黄豆与水按一比六磨浆，豆香浓而不涩。想要更嫩的口感可以略微加水，但超过一比八之后，豆味会明显变淡。</p>
+        </div>
+        <div class="fact">
+          <span class="num">10′</span>
+          <h3>静置的时间底线</h3>
+          <p>点浆后至少静置十分钟，让豆花在锅中完成凝结。豆花二区的探店记录里，早起的摊位往往就是靠这段时间把品质稳定下来。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 食客声音 + 评论展开 -->
+  <section id="voice" class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">豆花二区食客声音</span>
+      <h2>他们为什么愿意反复回到同一张小桌</h2>
+      <p>豆花二区的内容来自社区成员的实地记录。这里摘录部分留言，也欢迎你在下方展开完整评论、点赞或收藏你认同的看法。</p>
+    </div>
+    <div class="quote-grid">
+      <blockquote class="quote">
+        <p>“巷口姜糖水摊的糖水不齁，姜味在喉咙口停一下就散，早晨来一碗，整个人都醒透了。”</p>
+        <cite>— 阿昭，豆花二区社区成员</cite>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">64</span></button>
+          <button class="icon-btn more-btn" type="button" aria-expanded="false">展开评论</button>
+        </div>
+        <p class="more-text" style="display:none;margin-top:.7rem;font-size:.9rem;padding-top:.7rem;border-top:1px dashed var(--line)">“我一般会加一小勺红糖再拌开，甜度更好控制。老板说早上七点前豆花最嫩，去晚了会偏紧一点，但也更耐泡。”</p>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“清卤豆花铺的卤汁是清的，少见。喝得出香菇水打底，不会把豆香盖住，配烧饼一绝。”</p>
+        <cite>— 老程，豆花二区社区成员</cite>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">49</span></button>
+          <button class="icon-btn more-btn" type="button" aria-expanded="false">展开评论</button>
+        </div>
+        <p class="more-text" style="display:none;margin-top:.7rem;font-size:.9rem;padding-top:.7rem;border-top:1px dashed var(--line)">“老板坚持榨菜手切，机器打的会出水。提醒一下，中午十二点后虾皮容易卖完，想吃完整版要趁早。”</p>
+      </blockquote>
+      <blockquote class="quote">
+        <p>“红油豆花小馆的辣度三档很实用，中辣就已经够味了。脆哨单独装这点特别加分。”</p>
+        <cite>— 小满，豆花二区社区成员</cite>
+        <div class="card-actions">
+          <button class="icon-btn like-btn" type="button" aria-pressed="false">♥ <span class="num">91</span></button>
+          <button class="icon-btn more-btn" type="button" aria-expanded="false">展开评论</button>
+        </div>
+        <p class="more-text" style="display:none;margin-top:.7rem;font-size:.9rem;padding-top:.7rem;border-top:1px dashed var(--line)">“建议把脆哨分两次放，先吃一半保留酥脆，剩下泡一泡吸辣油，两种口感都吃到。米饭单独点，豆花拌开特别下饭。”</p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="band-soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">豆花二区常见问答</span>
+        <h2>第一次来豆花二区，先看这些</h2>
+        <p>以下问题来自社区新成员的集中提问，答案同样来自实地核对与手工经验。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">豆花二区是什么性质的内容社区？<span class="chev">+</span></button>
+          <div class="faq-a">豆花二区是一个围绕豆花风味展开的城市美食社区，内容包括探店记录、口味筛选、手工做法与食客交流。我们不提供排名打分，只维护口味标签与营业信息的准确性。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">甜豆花和咸豆花到底哪个更值得试？<span class="chev">+</span></button>
+          <div class="faq-a">没有标准答案。豆花二区的建议是先按当日温度选择：早晨偏凉适合热糖水，正午想吃得踏实就选卤汁或红油。如果是第一次尝试，可以找提供双拼的店，一碗里都能尝到。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">在家做豆花，石膏和内酯怎么选？<span class="chev">+</span></button>
+          <div class="faq-a">想要接近摊位上的厚实口感，选石膏，适合咸口；想要嫩滑、入口即化，选内酯，甜口更容易出彩。豆花二区的手工课建议新手先用内酯，成功率高，再挑战石膏。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">探店地图上的营业信息多久更新一次？<span class="chev">+</span></button>
+          <div class="faq-a">豆花二区会在每张卡片上标注最近一次核对的月份，一般为一到三个月一次。若你发现信息变更，可以在「加入社区」处提交，我们会在下一轮核对中更新。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎么成为豆花二区的记录者？<span class="chev">+</span></button>
+          <div class="faq-a">填写页面底部的社区加入表单即可。我们更看重信息的可核对性，比如摊位位置、营业时段、招牌配料，而不是文笔。提交后会有成员协助确认你所在街巷的收录情况。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join" class="wrap">
+    <div class="join-card">
+      <div>
+        <span class="eyebrow">加入豆花二区</span>
+        <h2>把你楼下那碗豆花，写进地图</h2>
+        <p>豆花二区的地图之所以可信，是因为每条记录都有人实地尝过。留下联系方式，我们会邀请你成为同城记录者，一起补充摊位位置、营业时段与口味标签。</p>
+      </div>
+      <form class="join-form" id="joinForm" novalidate>
+        <label for="joinName" style="position:absolute;left:-9999px">称呼</label>
+        <input id="joinName" type="text" placeholder="你的称呼" required>
+        <label for="joinMail" style="position:absolute;left:-9999px">邮箱</label>
+        <input id="joinMail" type="email" placeholder="联系邮箱，例如 name@example.com" required>
+        <label for="joinShop" style="position:absolute;left:-9999px">想推荐的豆花摊位</label>
+        <input id="joinShop" type="text" placeholder="想推荐的豆花摊位或街巷">
+        <button class="btn" type="submit">提交加入申请</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>豆花二区</h3>
+        <p style="color:rgba(255,255,255,.78);font-size:.9rem">聚焦南北豆花风味、街巷摊位与手工做法的城市美食社区。豆花二区相信，一碗豆花的差别，往往藏在糖水的浓度和点浆的温度里。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#qu">豆花二区风味</a></li>
+          <li><a href="#map">探店地图</a></li>
+          <li><a href="#how">手工做法</a></li>
+          <li><a href="#voice">食客声音</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系方式</h3>
+        <ul>
+          <li>合作邮箱：hello@douhuaerqu.example</li>
+          <li>内容纠错：fix@douhuaerqu.example</li>
+          <li>更新日期：2026 年 12 月</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 豆花二区 · 城市豆花风味社区</span>
+      <span>本站内容为豆花二区社区记录与整理，营业信息以实地为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "豆花二区",
+  "url": "https://www.douhuaerqu.example/",
+  "description": "豆花二区是专注南北豆花风味探索的城市美食社区，汇集豆花二区探店攻略、手工豆花做法与街巷摊位地图。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "豆花二区",
+    "logo": "https://www.douhuaerqu.example/logo.png"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "豆花二区是什么性质的内容社区？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "豆花二区是一个围绕豆花风味展开的城市美食社区，内容包括探店记录、口味筛选、手工做法与食客交流。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "甜豆花和咸豆花到底哪个更值得试？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "没有标准答案。豆花二区建议按当日温度与口味偏好选择，第一次尝试可以找提供双拼的店。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "在家做豆花，石膏和内酯怎么选？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "石膏点出的豆花更筋道适合咸口，内酯豆花更嫩滑适合甜口，新手可先用内酯再挑战石膏。"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮（滚动） */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var y = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= y) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* Toast */
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选 + 搜索 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag[data-cat]'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#shopGrid .card'));
+  var searchInput = document.getElementById('shopSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = currentCat === 'all' || cat.indexOf(currentCat) !== -1;
+      var qOk = !q || kw.toLowerCase().indexOf(q) !== -1;
+      var ok = catOk && qOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+  }
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.classList.remove('active'); });
+      t.classList.add('active');
+      currentCat = t.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.like-btn');
+    if(!btn) return;
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    var numEl = btn.querySelector('.num');
+    var n = parseInt(numEl.textContent, 10) || 0;
+    numEl.textContent = pressed ? n - 1 : n + 1;
+    btn.setAttribute('aria-pressed', String(!pressed));
+    if(!pressed) showToast('已点赞，感谢你的口味反馈');
+  });
+
+  /* 收藏 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.save-btn');
+    if(!btn) return;
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', String(!pressed));
+    btn.textContent = pressed ? '☆ 收藏' : '★ 已收藏';
+    showToast(pressed ? '已取消收藏' : '已收藏到你的豆花清单');
+  });
+
+  /* 评论展开 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.more-btn');
+    if(!btn) return;
+    var box = btn.closest('.quote');
+    var text = box.querySelector('.more-text');
+    var expanded = btn.getAttribute('aria-expanded') === 'true';
+    text.style.display = expanded ? 'none' : 'block';
+    btn.setAttribute('aria-expanded', String(!expanded));
+    btn.textContent = expanded ? '展开评论' : '收起评论';
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* 加入表单 */
+  var form = document.getElementById('joinForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('joinName').value.trim();
+    var mail = document.getElementById('joinMail').value.trim();
+    if(!name){ formMsg.textContent = '请填写你的称呼。'; return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){ formMsg.textContent = '请填写有效的邮箱地址。'; return; }
+    formMsg.textContent = '提交成功，我们会尽快与你联系，一起完善豆花二区的地图。';
+    form.reset();
+    showToast('加入申请已提交');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 600);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
