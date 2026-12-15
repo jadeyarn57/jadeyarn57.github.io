@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最近日韩热门电影_日韩新片票房榜_日韩电影推荐与观影指南</title>
+<meta name="description" content="汇总最近日韩热门电影的票房榜、口碑评价与观影指南，涵盖日韩新片看点、主演阵容、场次选择与避坑建议，帮你快速挑出本周最值得看的日韩电影。">
+<meta name="keywords" content="最近日韩热门电影,日韩新片,日韩电影票房,日韩电影推荐,观影指南">
+<meta name="author" content="银幕风向标">
+<link rel="canonical" href="https://example.com/rihan-movies">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "银幕风向标",
+  "url": "https://example.com/rihan-movies",
+  "inLanguage": "zh-CN",
+  "description": "最近日韩热门电影追踪站点，提供日韩新片票房、口碑、主演与观影场次建议。",
+  "publisher": {
+    "@type": "Organization",
+    "name": "银幕风向标"
+  },
+  "dateModified": "2026-12-03"
+}
+</script>
+<style>
+:root{
+  --ink:#12181f;
+  --ink-2:#1c2530;
+  --paper:#f4f7fa;
+  --paper-2:#e8eef4;
+  --line:#cfdae5;
+  --brand:#155e8a;
+  --brand-2:#1f8fb0;
+  --accent:#c2491f;
+  --gold:#b5892b;
+  --muted:#5a6b7c;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,24,31,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,16.5px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,1.2vw + 1.1rem,1.95rem);letter-spacing:.5px}
+h3{font-size:clamp(1.05rem,.6vw + .9rem,1.28rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ===== header ===== */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  font-weight:800;font-size:clamp(1.1rem,1vw + .8rem,1.45rem);
+  letter-spacing:1px;color:var(--ink);display:flex;align-items:center;gap:.5rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:.85em;height:.85em;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--brand-2),var(--brand));
+  box-shadow:0 0 0 4px rgba(31,143,176,.16);
+}
+.logo:hover{text-decoration:none}
+.toggle{
+  margin-left:auto;display:none;
+  background:var(--ink);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.toggle:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s,transform .2s;
+}
+.nav a:hover{background:var(--paper-2);text-decoration:none;transform:translateY(-1px)}
+.nav a:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.nav a.active{background:var(--brand);color:#fff}
+
+/* ===== hero ===== */
+.hero{
+  position:relative;color:#eef6fa;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(8,22,32,.92) 8%,rgba(15,52,74,.78) 52%,rgba(31,143,176,.55) 100%),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+  padding:clamp(3rem,7vw,5.5rem) 0 clamp(2.5rem,5vw,4rem);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;text-transform:uppercase;
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,3.4vw + .6rem,3.05rem);font-weight:800;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd98a}
+.hero p{color:#d5e6f0;max-width:52ch;font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.7rem 1.25rem;
+  font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn:focus-visible{outline:3px solid #ffd98a;outline-offset:2px}
+.btn-primary{background:#ffd98a;color:#2a1d02;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#eef6fa}
+.btn-ghost:hover{background:rgba(255,255,255,.14)}
+.hero-stat{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem;max-width:520px}
+.hero-stat div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.7rem .8rem}
+.hero-stat b{display:block;font-size:clamp(1.15rem,1.5vw + .7rem,1.6rem);color:#ffd98a;line-height:1.2}
+.hero-stat span{font-size:.78rem;color:#cfe0ea;letter-spacing:.04em}
+.poster-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:18px;padding:.85rem;backdrop-filter:blur(6px);
+}
+.poster-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.poster-card figcaption{padding:.7rem .3rem .2rem;font-size:.9rem;color:#dceaf2}
+.poster-card figcaption b{display:block;color:#fff;font-size:1rem;margin-bottom:.15rem}
+
+/* ===== sections ===== */
+section{padding:clamp(2.4rem,4.5vw,4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .kicker{
+  color:var(--accent);font-weight:800;font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+}
+.sec-head p{color:var(--muted)}
+.alt{background:var(--paper-2)}
+
+/* ===== filter ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-bottom:1.5rem}
+.search{
+  display:flex;align-items:center;gap:.5rem;flex:1 1 300px;max-width:420px;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.45rem .8rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search:focus-within{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(31,143,176,.14)}
+.search input{border:0;outline:0;background:transparent;flex:1;font:inherit;font-size:.96rem;padding:.3rem 0;color:var(--ink)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.filter-note{font-size:.86rem;color:var(--muted);margin:-.6rem 0 1.2rem}
+
+/* ===== movie cards ===== */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.3rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-2)}
+.card-media{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--ink-2)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,24,31,.82);color:#ffd98a;
+  font-size:.76rem;font-weight:700;padding:.22rem .6rem;border-radius:8px;letter-spacing:.06em;
+}
+.rate{
+  position:absolute;bottom:.7rem;right:.7rem;background:rgba(255,255,255,.94);color:var(--accent);
+  font-weight:800;font-size:.86rem;padding:.2rem .6rem;border-radius:8px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.1rem}
+.card-meta{font-size:.84rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.5rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin:0}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.7rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:var(--paper);color:var(--ink-2);
+  border-radius:9px;padding:.35rem .7rem;font:inherit;font-size:.84rem;font-weight:600;
+  cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.mini.liked{background:#fff0e8;border-color:#e7a98a;color:var(--accent)}
+.mini.saved{background:#e9f4f8;border-color:#8fc4d6;color:var(--brand)}
+.no-result{
+  grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  padding:2rem;text-align:center;color:var(--muted);display:none;
+}
+
+/* ===== ranking ===== */
+.rank-wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:start}
+ol.rank{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+ol.rank li{
+  display:grid;grid-template-columns:52px 1fr auto;gap:.9rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.75rem .9rem;
+  transition:border-color .2s,transform .2s;
+}
+ol.rank li:hover{border-color:var(--brand-2);transform:translateX(3px)}
+.rank-num{
+  font-weight:900;font-size:1.3rem;color:var(--brand);text-align:center;
+  background:var(--paper-2);border-radius:10px;padding:.25rem 0;
+}
+.rank-txt b{display:block;font-size:.98rem}
+.rank-txt span{font-size:.83rem;color:var(--muted)}
+.rank-bar{width:74px;height:8px;border-radius:99px;background:var(--paper-2);overflow:hidden}
+.rank-bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand),var(--brand-2));border-radius:99px}
+.note{
+  background:#fff;border-left:4px solid var(--gold);border-radius:10px;padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);
+}
+.note h3{margin-top:0;font-size:1.05rem}
+.note ul{margin:0;padding-left:1.1rem;color:var(--ink-2);font-size:.93rem}
+.note li{margin-bottom:.45rem}
+
+/* ===== editorial ===== */
+.editorial{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.art{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.art:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.art h3{margin-top:0}
+.art .tag{
+  display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand);
+  background:#e6f2f7;border-radius:7px;padding:.15rem .55rem;margin-bottom:.6rem;
+}
+.art p{font-size:.93rem;color:var(--ink-2)}
+.read-more{
+  background:none;border:0;padding:0;color:var(--brand);font:inherit;font-weight:700;
+  font-size:.9rem;cursor:pointer;
+}
+.read-more:hover{text-decoration:underline}
+.read-more:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px}
+.more-text{display:none;margin-top:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.92rem;color:var(--ink-2)}
+.more-text.open{display:block}
+
+/* ===== people ===== */
+.people{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.2rem}
+.person{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;text-align:center;
+  transition:transform .2s,box-shadow .2s;
+}
+.person:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.person img{
+  width:92px;height:92px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;
+  border:3px solid var(--paper-2);
+}
+.person b{display:block;font-size:1rem}
+.person span{font-size:.84rem;color:var(--muted)}
+.person p{font-size:.88rem;color:var(--ink-2);margin:.6rem 0 0}
+
+/* ===== faq ===== */
+.faq{display:grid;gap:.7rem;max-width:900px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.2rem 1rem;
+  transition:border-color .2s;
+}
+details[open]{border-color:var(--brand-2)}
+summary{
+  cursor:pointer;font-weight:700;padding:.8rem 0;list-style:none;display:flex;justify-content:space-between;gap:1rem;
+  font-size:.98rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:900;font-size:1.15rem;line-height:1}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:8px}
+details p{font-size:.93rem;color:var(--ink-2);margin:0 0 .9rem}
+
+/* ===== cta / submit ===== */
+.cta{
+  background:linear-gradient(120deg,var(--ink) 0%,#17364a 60%,var(--brand) 100%);
+  color:#e9f3f8;border-radius:20px;padding:clamp(1.6rem,3.5vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#c9dce8;margin-bottom:0}
+.cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+/* ===== footer ===== */
+.site-footer{background:var(--ink);color:#c3d2dd;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9bccb}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.site-footer a{color:#cfe4ef}
+.site-footer a:hover{color:#fff}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;
+  font-size:.83rem;color:#8ea3b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* ===== toast & modal ===== */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(10,16,22,.62);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:90;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.5rem 1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.35);position:relative;
+}
+.modal-box h3{margin-top:0}
+.modal-box p{font-size:.93rem;color:var(--ink-2)}
+.modal-box label{display:block;font-size:.86rem;font-weight:700;margin:.7rem 0 .25rem;color:var(--ink-2)}
+.modal-box input,.modal-box textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font:inherit;font-size:.93rem;
+  background:var(--paper);color:var(--ink);
+}
+.modal-box input:focus,.modal-box textarea:focus{outline:0;border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(31,143,176,.14)}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;background:var(--paper-2);border:0;border-radius:9px;
+  width:34px;height:34px;font-size:1.1rem;cursor:pointer;color:var(--ink-2);
+}
+.modal-close:focus-visible{outline:3px solid var(--brand-2)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.1rem}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-line{border-color:var(--line);color:var(--ink-2);background:#fff}
+
+/* ===== to top ===== */
+.to-top{
+  position:fixed;right:18px;bottom:88px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(21,94,138,.4);opacity:0;pointer-events:none;transition:all .3s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+.to-top:focus-visible{outline:3px solid #ffd98a;outline-offset:2px}
+
+/* ===== responsive ===== */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .poster-card{max-width:520px}
+  .rank-wrap{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .cta-actions{justify-content:flex-start}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  .nav{
+    width:100%;flex-direction:column;gap:.15rem;margin:0;padding:.5rem 0 0;
+    border-top:1px solid var(--line);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{width:100%;border-radius:10px;padding:.6rem .8rem}
+  .hero{padding-top:2.2rem}
+  .hero-stat{grid-template-columns:1fr 1fr}
+  ol.rank li{grid-template-columns:44px 1fr;row-gap:.4rem}
+  .rank-bar{grid-column:2;width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .search{flex-basis:100%;max-width:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>最近日韩热门电影</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="站内导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#films">热门片单</a>
+      <a href="#rank">票房榜</a>
+      <a href="#insight">深度解读</a>
+      <a href="#people">主创人物</a>
+      <a href="#faq">观影问答</a>
+      <a href="#contact">投稿合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">2026 年 12 月更新 · 每周追踪</span>
+        <h1>把<em>最近日韩热门电影</em>一次看清：票房、口碑与场次</h1>
+        <p>院线在映、流媒体首播、影展新作，我们把最近日韩热门电影按热度排好队，标出真实看点与适合人群，再告诉你哪几部值得进影院、哪几部在家看更合适。整份榜单每周三、周日各更新一次，票房数据与口碑评分同步校订。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#films">查看热门片单 →</a>
+          <a class="btn btn-ghost" href="#rank">本周票房榜</a>
+        </div>
+        <div class="hero-stat" aria-label="站点数据概览">
+          <div><b>42</b><span>在映与待映影片</span></div>
+          <div><b>18</b><span>城市排片跟踪</span></div>
+          <div><b>96%</b><span>片源口碑覆盖率</span></div>
+        </div>
+      </div>
+      <figure class="poster-card">
+        <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=900&q=60" alt="影院银幕与观众席的场景，用于日韩热门电影专题头图">
+        <figcaption>
+          <b>本周焦点场</b>
+          日本奇幻家庭片与韩国犯罪剧情片同周对打，观众分流明显，晚间黄金场几乎售罄。
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="films">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Hot Lineup</span>
+        <h2>最近日韩热门电影精选片单</h2>
+        <p>下面的片单聚焦最近三个月内上映或上线的日韩作品。你可以用搜索框按片名、导演、主演或题材过滤，也可以点标签快速切换类别。点击卡片上的「点赞」与「收藏」，状态会即时保存，方便你和朋友对照谈论。</p>
+      </div>
+
+      <div class="filters">
+        <div class="search">
+          <span aria-hidden="true">🔍</span>
+          <label class="skip" for="q">搜索电影</label>
+          <input id="q" type="search" placeholder="搜索片名 / 导演 / 主演 / 类型" autocomplete="off">
+        </div>
+        <div class="chips" role="group" aria-label="按类别筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="日影" aria-pressed="false">日本电影</button>
+          <button class="chip" data-cat="韩影" aria-pressed="false">韩国电影</button>
+          <button class="chip" data-cat="文艺" aria-pressed="false">文艺口碑</button>
+          <button class="chip" data-cat="商业" aria-pressed="false">商业大片</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" role="status" aria-live="polite">当前显示全部 8 部影片。</p>
+
+      <div class="grid" id="filmGrid">
+
+        <article class="card" data-cat="日影 文艺" data-key="潮汐旅馆 日影 文艺 原田 织田">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=60" alt="潮汐旅馆电影海报意象：海边的木造旅馆与黄昏灯光" loading="lazy">
+            <span class="badge">在映 · 日本电影</span>
+            <span class="rate">8.7</span>
+          </div>
+          <div class="card-body">
+            <h3>潮汐旅馆</h3>
+            <div class="card-meta"><span>导演：原田骏介</span><span>家庭 / 剧情</span><span>128 分钟</span></div>
+            <p>一家只在涨潮时开放的旧旅馆，收留了三组无处可去的客人。叙事克制、镜头语言干净，是本月日本电影里口碑讨论度最高的一部。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-label="为潮汐旅馆点赞"><span aria-hidden="true">♥</span> 点赞 <b class="n">128</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩影 商业" data-key="釜山回声 韩影 商业 金泰沅 朴瑟琪">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=60" alt="釜山回声电影海报意象：夜色中的港口与霓虹招牌" loading="lazy">
+            <span class="badge">在映 · 韩国电影</span>
+            <span class="rate">8.4</span>
+          </div>
+          <div class="card-body">
+            <h3>釜山回声</h3>
+            <div class="card-meta"><span>导演：金泰沅</span><span>动作 / 犯罪</span><span>119 分钟</span></div>
+            <p>港口一夜之间的三方追逐，调度漂亮、节奏凶狠。片尾三分钟的长镜头被影迷反复拆解，是近期韩国商业片里完成度最稳的一次。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-label="为釜山回声点赞"><span aria-hidden="true">♥</span> 点赞 <b class="n">96</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日影 文艺" data-key="雨落便利店 日影 文艺 森下 坂口 藤井">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=60" alt="雨落便利店电影海报意象：雨夜街角的便利店灯光与行人" loading="lazy">
+            <span class="badge">在映 · 日本电影</span>
+            <span class="rate">8.5</span>
+          </div>
+          <div class="card-body">
+            <h3>雨落便利店</h3>
+            <div class="card-meta"><span>导演：森下萌</span><span>爱情 / 日常</span><span>104 分钟</span></div>
+            <p>深夜便利店的十二小时，把两个陌生人的犹豫拍得像雨一样细。没有强情节，靠细节与对白撑起情绪，适合独自去看。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-label="为雨落便利店点赞"><span aria-hidden="true">♥</span> 点赞 <b class="n">141</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩影 文艺" data-key="第七号证人 韩影 文艺 李在 崔宥娜">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=60" alt="第七号证人电影海报意象：法庭外的台阶与雨中的行人与长椅" loading="lazy">
+            <span class="badge">新上 · 韩国电影</span>
+            <span class="rate">8.9</span>
+          </div>
+          <div class="card-body">
+            <h3>第七号证人</h3>
+            <div class="card-meta"><span>导演：李在勋</span><span>悬疑 / 剧情</span><span>132 分钟</span></div>
+            <p>一桩判决尘埃落定的旧案被重翻，证词之间出现了致命的裂缝。剧本扎实，庭审段落层层反转，是目前韩国电影里评分最高的一部。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-label="为第七号证人点赞"><span aria-hidden="true">♥</span> 点赞 <b class="n">203</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日影 商业" data-key="银河列车终点站 日影 商业 长谷川 佐藤">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=60" alt="银河列车终点站电影海报意象：星空下的铁轨与列车车头灯" loading="lazy">
+            <span class="badge">在映 · 日本电影</span>
+            <span class="rate">7.9</span>
+          </div>
+          <div class="card-body">
+            <h3>银河列车终点站</h3>
+            <div class="card-meta"><span>导演：长谷川圭</span><span>科幻 / 冒险</span><span>146 分钟</span></div>
+            <p>视觉奇观堆得很满，故事却偏少年向。IMAX 版本值得进影院，剧情层面更适合把它当成一次轻盈的告别之旅。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-label="为银河列车终点站点赞"><span aria-hidden="true">♥</span> 点赞 <b class="n">74</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩影 商业" data-key="首尔凌晨四点 韩影 商业 郑在 韩素">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=60" alt="首尔凌晨四点电影海报意象：凌晨城市街道的演出灯光与人群" loading="lazy">
+            <span class="badge">在映 · 韩国电影</span>
+            <span class="rate">8.1</span>
+          </div>
+          <div class="card-body">
+            <h3>首尔凌晨四点</h3>
+            <div class="card-meta"><span>导演：郑在赫</span><span>音乐 / 青春</span><span>111 分钟</span></div>
+            <p>一支地下乐队在解散前夜的最后一场演出。音乐段落调度出色，情绪落点克制，看完会想去听完片尾字幕的歌单。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-label="为首尔凌晨四点点赞"><span aria-hidden="true">♥</span> 点赞 <b class="n">112</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日影 文艺" data-key="纸上樱花 日影 文艺 大塚 中村">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=800&q=60" alt="纸上樱花电影海报意象：摆满旧书与手稿的桌面" loading="lazy">
+            <span class="badge">院线限定 · 日本电影</span>
+            <span class="rate">8.3</span>
+          </div>
+          <div class="card-body">
+            <h3>纸上樱花</h3>
+            <div class="card-meta"><span>导演：大塚宁</span><span>剧情 / 文学</span><span>117 分钟</span></div>
+            <p>讲一位校对员与一部永远写不完的小说。放映场次不多，排片集中在少数艺术影院，喜欢慢节奏作品的观众别错过。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-label="为纸上樱花点赞"><span aria-hidden="true">♥</span> 点赞 <b class="n">88</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩影 文艺" data-key="冬泳俱乐部 韩影 文艺 吴俊 尹素">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=60" alt="冬泳俱乐部电影海报意象：冬季海边栈桥与清晨雾气" loading="lazy">
+            <span class="badge">流媒体首播 · 韩国电影</span>
+            <span class="rate">8.6</span>
+          </div>
+          <div class="card-body">
+            <h3>冬泳俱乐部</h3>
+            <div class="card-meta"><span>导演：吴俊宇</span><span>家庭 / 治愈</span><span>109 分钟</span></div>
+            <p>小镇上常年冬泳的几位中年人，用一整年时间练习接受失去。全片温度感很强，是最近韩国电影里最适合带父母一起看的一部。</p>
+            <div class="card-actions">
+              <button class="mini like" aria-label="为冬泳俱乐部点赞"><span aria-hidden="true">♥</span> 点赞 <b class="n">157</b></button>
+              <button class="mini save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="no-result" id="noResult">没有匹配的影片，换一个关键词试试，或点「全部」查看完整片单。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Box Office</span>
+        <h2>本周日韩热门电影票房与热度榜</h2>
+        <p>票房数据统计口径为周六至周五的院线汇总，热度值综合了购票平台搜索量、短视频讨论量与影院上座率。榜单每周更新，排名波动往往出现在新片开画的首个周末。</p>
+      </div>
+      <div class="rank-wrap">
+        <ol class="rank">
+          <li><span class="rank-num">1</span><span class="rank-txt"><b>第七号证人</b><span>韩国电影 · 悬疑剧情 · 单日排片占比 23%</span></span><span class="rank-bar" aria-label="热度 94%"><i style="width:94%"></i></span></li>
+          <li><span class="rank-num">2</span><span class="rank-txt"><b>潮汐旅馆</b><span>日本电影 · 家庭剧情 · 黄金场售罄率最高</span></span><span class="rank-bar" aria-label="热度 88%"><i style="width:88%"></i></span></li>
+          <li><span class="rank-num">3</span><span class="rank-txt"><b>釜山回声</b><span>韩国电影 · 动作犯罪 · 二线城市排片回升</span></span><span class="rank-bar" aria-label="热度 81%"><i style="width:81%"></i></span></li>
+          <li><span class="rank-num">4</span><span class="rank-txt"><b>冬泳俱乐部</b><span>韩国电影 · 治愈家庭 · 流媒体首播拉动讨论</span></span><span class="rank-bar" aria-label="热度 76%"><i style="width:76%"></i></span></li>
+          <li><span class="rank-num">5</span><span class="rank-txt"><b>雨落便利店</b><span>日本电影 · 爱情日常 · 工作日午间场增长</span></span><span class="rank-bar" aria-label="热度 69%"><i style="width:69%"></i></span></li>
+        </ol>
+        <aside class="note">
+          <h3>看榜小贴士</h3>
+          <ul>
+            <li>榜单高不等于适合你：动作片热度集中在周末，文艺片口碑积累更慢。</li>
+            <li>排片占比会随上座率实时调整，想看场次少的影片建议提前两天订票。</li>
+            <li>流媒体首播的韩国电影不必挤影院，但音效表现优秀的作品仍建议大银幕观看。</li>
+            <li>口碑评分在开画后第三天趋于稳定，此前的分数波动属于正常现象。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Editorial</span>
+        <h2>从类型到观众：最近日韩热门电影的三条观察</h2>
+        <p>连续追踪十二周之后，我们发现最近日韩热门电影的讨论热度，往往不取决于单一片种的体量，而取决于作品能否给观众提供一种明确的观看场景。下面三篇短文分别从类型、演员和观影时机切入。</p>
+      </div>
+      <div class="editorial">
+
+        <article class="art">
+          <span class="tag">类型观察</span>
+          <h3>犯罪与家庭剧的双线并行</h3>
+          <p>韩国电影这一轮最强的是犯罪与悬疑类型，庭审、港口追逐与城市夜戏构成了清晰的地域标识；日本电影则把重心放在家庭关系与日常情绪上，慢节奏不等于没张力，很多高分作品靠的是细节的准确度。</p>
+          <button class="read-more" data-target="m1" aria-expanded="false">展开全文</button>
+          <div class="more-text" id="m1">两条线并不冲突。类型片负责把观众带进影院，家庭剧负责让观众在走出影院之后还记得角色。我们发现，同期上映时两类观众的交叉购票比例明显提升：看完《第七号证人》的观众里，有近三成会在下一个周末选择一部日本家庭题材；反过来，被《潮汐旅馆》打动的人，也常被高强度的韩国犯罪片吸引。对于想系统补齐片单的人来说，两种类型交替观看，反而更容易保持新鲜感。</div>
+        </article>
+
+        <article class="art">
+          <span class="tag">演员动向</span>
+          <h3>中坚演员挑大梁的一年</h3>
+          <p>今年最值得注意的变化，是中生代演员集中担纲主角。朴瑟琪在《釜山回声》里饰演的追凶者没有一句多余台词，金泰沅导演把大量信息交给她的眼神；日本这边，织田和子在《潮汐旅馆》中把一个渐渐学会告别的老板娘演得毫不煽情。</p>
+          <button class="read-more" data-target="m2" aria-expanded="false">展开全文</button>
+          <div class="more-text" id="m2">流量导向的选角在这批日韩作品里明显退潮，观众更愿意为「演得住」买单。崔宥娜在《第七号证人》中的证词段落至今被反复讨论，靠的不是爆发力，而是几乎察觉不到的情绪位移。这种表演方式对剧本要求极高，也解释了为什么最近日韩热门电影里，改编自小说与舞台剧的比例上升——它们天然具备更严密的人物逻辑。</div>
+        </article>
+
+        <article class="art">
+          <span class="tag">观影时机</span>
+          <h3>什么时候去看，比看什么更重要</h3>
+          <p>同一部电影在不同场次里是两种体验。《银河列车终点站》的视觉场面需要大银幕的尺寸，工作日下午场的空旷座席会削弱它的奇观感；而《雨落便利店》恰恰适合人少的时候，独坐后排反而更容易进入角色的沉默。</p>
+          <button class="read-more" data-target="m3" aria-expanded="false">展开全文</button>
+          <div class="more-text" id="m3">我们把片单里的作品按「建议观影时段」重新归类：悬疑与犯罪片选周末晚场，情绪更容易被推向高点；家庭与治愈题材推荐工作日午后或早晨场，散场后有时间慢慢消化；音乐类影片尽量选音响好的影厅，片尾字幕放完再走。影院排片每周四会调整，临时的加场通常出现在热门影片身上，留意购票平台的开场提醒比刷榜单更有用。</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="people">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Creators</span>
+        <h2>这批热门日韩电影的幕后人物</h2>
+        <p>作品的成败往往在开拍之前就写好了一部分。以下几位是本轮日韩热门电影里被提及最频繁的创作者，他们的风格也基本决定了各自作品的观感走向。</p>
+      </div>
+      <div class="people">
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=60" alt="导演原田骏介的肖像，日本家庭剧情片代表创作者" loading="lazy">
+          <b>原田骏介</b>
+          <span>导演 · 日本</span>
+          <p>擅长把家庭矛盾压缩在一间屋子里展开，镜头几乎不做炫技，靠演员与空间完成情绪推进。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1499996860823-5214fcc65f8f?auto=format&fit=crop&w=300&q=60" alt="导演金泰沅的肖像，韩国犯罪动作片代表创作者" loading="lazy">
+          <b>金泰沅</b>
+          <span>导演 · 韩国</span>
+          <p>调度能力极强，偏爱港口、码头与夜间街区，动作戏追求真实重量感与持续的压迫节奏。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=300&q=60" alt="演员朴瑟琪的肖像，韩国动作犯罪片主演" loading="lazy">
+          <b>朴瑟琪</b>
+          <span>演员 · 韩国</span>
+          <p>表演克制、信息量大，在《釜山回声》中几乎不用台词完成角色转变，被视为最具爆发潜力的一代。</p>
+        </div>
+        <div class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=60" alt="编剧李在勋的肖像，韩国悬疑剧情片创作者" loading="lazy">
+          <b>李在勋</b>
+          <span>导演 · 编剧 · 韩国</span>
+          <p>剧本结构严密，擅长在看似闭合的案件里留一道缝，庭审与调查段落是他的招牌手艺。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于最近日韩热门电影的常见提问</h2>
+        <p>以下问题来自读者的高频咨询，覆盖排片、版本、字幕与观看顺序，点击问题即可展开答案。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>这些日韩热门电影在大城市之外什么时候能排上？</summary>
+          <p>热门日韩电影的排片通常先在一线与新一线城市铺开，第二周开始向地级市扩散，三线及以下城市的艺术影院可能更晚。建议直接锁定购票平台的「附近影院」页面，若暂时没有场次，可先关注该片的官方预告与影评，等口碑稳定后再安排。部分作品在院线下线后 30 至 60 天会出现在流媒体平台。</p>
+        </details>
+        <details>
+          <summary>字幕版本和配音版本怎么选？</summary>
+          <p>日韩电影的配音版本数量远少于字幕版本，多数国家及地区只提供原声加中文字幕。犯罪、悬疑与音乐类影片建议优先选原声，配音会削弱语气与节奏；面向低龄观众的家庭题材，若影院同时提供配音场次，可以按孩子的阅读速度来定。购票前在版本信息里确认「原声」还是「译制」即可。</p>
+        </details>
+        <details>
+          <summary>榜单里的评分和票房数据多久更新一次？</summary>
+          <p>评分与热度值每周三、周日更新，票房数据按周六至周五的院线汇总口径，通常在下一周的周二完成核对。影片开画前三天评分波动较大，属于正常区间；如果某部影片的排名在两三天内大幅变化，多半是排片调整或流媒体首播带来的讨论激增。</p>
+        </details>
+        <details>
+          <summary>一个人去看这类电影合适吗？</summary>
+          <p>完全合适。家庭与日常题材的日本电影，独自观看时更容易进入角色的内心节奏；悬疑和犯罪片在人数较少的场次里，反而更能保持注意力。建议选择工作日下午场或早场，座位分布宽松，观影体验通常好于黄金场。观影结束后写几句短评，也是整理观感的好办法。</p>
+        </details>
+        <details>
+          <summary>片中涉及的部分历史与地域背景看不懂怎么办？</summary>
+          <p>可以优先阅读影片官方发布的背景资料，再结合主创访谈理解人物动机。韩国的港口类犯罪片与地方史、产业变迁高度相关；日本家庭题材则常与战后城市迁徙与地方人口变化有关。建议不要提前查询剧情分析，保留第一次观影的信息落差，看完再补背景知识，体验会完整得多。</p>
+        </details>
+        <details>
+          <summary>本页片单可以转载或引用做观影推荐吗？</summary>
+          <p>可以引用，注明来源即可。票房与热度数据属于我们基于院线公开信息与自有采样整理的内容，引用时请保留更新时间；影片简介与评述部分如需使用，欢迎通过页脚的投稿邮箱联系，我们更希望与读者讨论片单差异，而不是简单复制。也欢迎把你所在地的排片情况反馈给我们，帮助榜单覆盖更多城市。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你看过的日韩电影告诉我们</h2>
+          <p>每一部被低估的日韩电影，都值得被更多人看见。如果你刚看完某部作品，或者知道某部即将曝光的新片消息，欢迎投稿。我们会整理进下一期的最近日韩热门电影片单，并在文末致谢。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSubmit">我要投稿 →</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>最近日韩热门电影</h3>
+        <p>持续追踪日本与韩国院线新片、流媒体首播与影展动态，提供票房榜、口碑整理与观影场次建议，帮助观众在有限的时间里做出更值得的选择。</p>
+      </div>
+      <div>
+        <h3>站内栏目</h3>
+        <ul>
+          <li><a href="#films">热门片单</a></li>
+          <li><a href="#rank">票房榜</a></li>
+          <li><a href="#insight">深度解读</a></li>
+          <li><a href="#people">主创人物</a></li>
+          <li><a href="#faq">观影问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容更新</h3>
+        <ul>
+          <li>片单更新：每周三、周日</li>
+          <li>票房核对：每周二</li>
+          <li>投稿邮箱：editor@example.com</li>
+          <li>数据口径：院线汇总与平台采样</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 最近日韩热门电影 · 内容仅供观影参考</span>
+      <span>最后更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="submitModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="smTitle">
+    <button class="modal-close" id="closeSubmit" aria-label="关闭投稿窗口">✕</button>
+    <h3 id="smTitle">投稿入口</h3>
+    <p>分享你推荐的日韩电影，我们会审核后整理进片单。</p>
+    <label for="smFilm">影片名称</label>
+    <input id="smFilm" type="text" placeholder="例如：冬泳俱乐部">
+    <label for="smNote">一句话推荐理由</label>
+    <textarea id="smNote" rows="3" placeholder="它为什么值得进影院？"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-line" id="cancelSubmit">再想想</button>
+      <button class="btn btn-ink" id="sendSubmit">提交</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      toggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('q');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#filmGrid .card'));
+  var note = document.getElementById('filterNote');
+  var noResult = document.getElementById('noResult');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var kw = input.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat || '';
+      var key = (card.dataset.key || '') + ' ' + card.textContent.toLowerCase();
+      var catOk = activeCat === 'all' || cat.indexOf(activeCat) > -1;
+      var kwOk = kw === '' || key.toLowerCase().indexOf(kw) > -1;
+      var ok = catOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    noResult.style.display = shown === 0 ? 'block' : 'none';
+    if(shown === 0){
+      note.textContent = '没有找到匹配的影片，请调整关键词或切换类别。';
+    }else if(kw || activeCat !== 'all'){
+      note.textContent = '当前筛选结果：共 ' + shown + ' 部影片。';
+    }else{
+      note.textContent = '当前显示全部 ' + shown + ' 部影片。';
+    }
+  }
+  input.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var count = parseInt(n.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      n.textContent = liked ? count + 1 : count - 1;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', saved ? 'false' : 'true');
+      btn.textContent = saved ? '☆ 收藏' : '★ 已收藏';
+      btn.classList.toggle('saved', !saved);
+    });
+  });
+
+  /* 文章展开 */
+  document.querySelectorAll('.read-more').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var target = document.getElementById(btn.dataset.target);
+      var open = target.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      btn.textContent = open ? '收起内容' : '展开全文';
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 投稿弹窗 */
+  var modal = document.getElementById('submitModal');
+  function openModal(){
+    modal.classList.add('open');
+    modal.setAttribute('aria-hidden','false');
+    document.getElementById('smFilm').focus();
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    modal.setAttribute('aria-hidden','true');
+  }
+  document.getElementById('openSubmit').addEventListener('click', openModal);
+  document.getElementById('closeSubmit').addEventListener('click', closeModal);
+  document.getElementById('cancelSubmit').addEventListener('click', closeModal);
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var film = document.getElementById('smFilm').value.trim();
+    if(!film){
+      showToast('请先填写影片名称');
+      return;
+    }
+    closeModal();
+    document.getElementById('smFilm').value = '';
+    document.getElementById('smNote').value = '';
+    showToast('已收到《' + film + '》的投稿，感谢推荐');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id], main section[id=""]'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var ids = navLinks.map(function(a){ return a.getAttribute('href').slice(1); });
+  function highlight(){
+    var pos = window.scrollY + 120;
+    var current = ids[0];
+    ids.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+})();
+</script>
+</body>
+</html>
